@@ -4,16 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bikram Duwal | Software Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
   </head>
 
   <body>
-    <header>
-      <div>
-        <div>
-          <span>Bikram Duwal</span>
-          <span>Software Engineer</span>
+    <header class="navbar">
+      <div class="nav-container container">
+        <div class="brand">
+          <div class="brand-mark">BD</div>
+          <div class="brand-text">
+            <span class="name">Bikram Duwal</span>
+            <span class="role">Software Engineer</span>
+          </div>
         </div>
-        <nav>
+
+        <nav class="nav-links">
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
@@ -27,69 +35,80 @@
 
     <main>
       <!-- Home Section -->
-      <section id="home">
-        <div>
-          <p>Enterprise Backend Engineer</p>
-          <h1>Hi, I'm Bikram Duwal</h1>
-          <p><strong>Software Engineer | .NET Backend Engineer | Angular Developer</strong></p>
-          <p>
-            Software developer with 7+ years delivering large-scale pharmaceutical manufacturing systems. I specialize in backend services with C# and .NET, lead migrations to .NET Core for performance and security, and mentor teams through clean architecture, background automation, and structured logging.
-          </p>
-          <div>
-            <a href="#projects">View Projects</a>
-            <a href="#experience">See Experience</a>
+      <section id="home" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">Enterprise Backend Engineer</p>
+            <h1>Hi, I'm Bikram Duwal</h1>
+            <p class="headline">Software Engineer | .NET Backend Engineer | Angular Developer</p>
+            <p class="lede">
+              Software developer with 7+ years delivering large-scale pharmaceutical manufacturing systems. I specialize in backend services with C# and .NET, lead migrations to .NET Core for performance and security, and mentor teams through clean architecture, background automation, and structured logging.
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="#projects">View Projects</a>
+              <a class="btn ghost" href="#experience">See Experience</a>
+            </div>
+            <div class="hero-highlights">
+              <div class="pill">
+                <span class="pill-number">7+</span>
+                <span class="pill-label">years enterprise delivery</span>
+              </div>
+              <div class="pill">.NET Core migrations</div>
+              <div class="pill">Hangfire automation</div>
+              <div class="pill">Serilog observability</div>
+            </div>
           </div>
-          <div>
-            <span>7+ years enterprise delivery</span>
-            <span>.NET Core migrations</span>
-            <span>Hangfire automation</span>
-            <span>Serilog observability</span>
-          </div>
-        </div>
 
-        <div>
-          <div>
-            <img src="images/bikram-duwal.jpg" alt="Portrait of Bikram Duwal" width="300">
-          </div>
-          <p>
-            Focused on resilient APIs, production forecasting, and manufacturing workflows with clean, maintainable code.
-          </p>
-          <div>
-            <div>
-              <span>Backend</span>
-              <strong>C# / .NET / REST</strong>
-            </div>
-            <div>
-              <span>Frontend</span>
-              <strong>Angular 18</strong>
-            </div>
-            <div>
-              <span>Learning</span>
-              <strong>WebSockets</strong>
+          <div class="hero-visual">
+            <div class="glass-card">
+              <div class="avatar">
+                <img src="images/bikram-duwal.jpg" alt="Portrait of Bikram Duwal">
+              </div>
+              <div class="mini-summary">
+                Focused on resilient APIs, production forecasting, and manufacturing workflows with clean, maintainable code.
+              </div>
+              <div class="mini-stats">
+                <div class="stat">
+                  <span>Backend</span>
+                  <strong>C# / .NET / REST</strong>
+                </div>
+                <div class="stat">
+                  <span>Frontend</span>
+                  <strong>Angular 18</strong>
+                </div>
+                <div class="stat">
+                  <span>Learning</span>
+                  <strong>WebSockets</strong>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </section>
 
       <!-- About Section -->
-      <section id="about">
-        <div>
-          <p>About Me</p>
-          <h2>Building reliable enterprise software</h2>
-          <p>
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">About Me</p>
+            <h2>Building reliable enterprise software</h2>
+          </div>
+          <p class="body-text">
             I'm a software developer with 7+ years at the same company delivering and modernizing pharmaceutical manufacturing systems. My work centers on backend engineering with C# and .NET, leading migrations from .NET Framework to .NET Core, and implementing automation with Hangfire alongside structured logging via Serilog. I follow clean architecture principles, using the MVP, repository, and result patterns to keep systems maintainable. I mentor junior developers, run code reviews, and align engineering with business goals. Currently, I am pursuing an MSc in Software Engineering at the University of Europe for Applied Sciences in Potsdam, Germany.
           </p>
         </div>
       </section>
 
       <!-- Skills Section -->
-      <section id="skills">
-        <div>
-          <p>Skills</p>
-          <h2>Core capabilities</h2>
-          <div>
-            <div>
-              <h3>Backend</h3>
+      <section id="skills" class="section muted">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Skills</p>
+            <h2>Core capabilities</h2>
+          </div>
+          <div class="skills-grid">
+            <div class="card">
+              <div class="card-title">Backend</div>
               <ul>
                 <li>C#, .NET, .NET Core, ASP.NET MVC</li>
                 <li>ASP.NET Core Web API, REST services</li>
@@ -98,8 +117,8 @@
                 <li>Structured logging with Serilog</li>
               </ul>
             </div>
-            <div>
-              <h3>Frontend</h3>
+            <div class="card">
+              <div class="card-title">Frontend</div>
               <ul>
                 <li>Angular 18 & standalone components</li>
                 <li>Routing and route guards</li>
@@ -108,8 +127,8 @@
                 <li>Responsive UI patterns</li>
               </ul>
             </div>
-            <div>
-              <h3>Databases</h3>
+            <div class="card">
+              <div class="card-title">Databases</div>
               <ul>
                 <li>MS SQL Server</li>
                 <li>Schema design & optimization</li>
@@ -117,8 +136,8 @@
                 <li>Data integrity & performance tuning</li>
               </ul>
             </div>
-            <div>
-              <h3>Architecture & Practices</h3>
+            <div class="card">
+              <div class="card-title">Architecture & Practices</div>
               <ul>
                 <li>Clean architecture</li>
                 <li>MVP, repository, and result patterns</li>
@@ -127,8 +146,8 @@
                 <li>Quality-first delivery mindset</li>
               </ul>
             </div>
-            <div>
-              <h3>Tools</h3>
+            <div class="card">
+              <div class="card-title">Tools</div>
               <ul>
                 <li>Git & collaborative workflows</li>
                 <li>Serilog dashboards</li>
@@ -142,15 +161,17 @@
       </section>
 
       <!-- Experience Section -->
-      <section id="experience">
-        <div>
-          <p>Experience</p>
-          <h2>Impact across enterprise systems</h2>
-          <div>
-            <article>
-              <div>
-                <span>7+ years</span>
-                <span>Pharmaceutical Manufacturing Systems</span>
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Experience</p>
+            <h2>Impact across enterprise systems</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="duration">7+ years</span>
+                <span class="location">Pharmaceutical Manufacturing Systems</span>
               </div>
               <h3>Software Developer & Team Lead</h3>
               <ul>
@@ -161,10 +182,10 @@
               </ul>
             </article>
 
-            <article>
-              <div>
-                <span>6 months</span>
-                <span>Production Forecasting</span>
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="duration">6 months</span>
+                <span class="location">Production Forecasting</span>
               </div>
               <h3>Production Forecasting Software</h3>
               <ul>
@@ -174,10 +195,10 @@
               </ul>
             </article>
 
-            <article>
-              <div>
-                <span>Modernization</span>
-                <span>Architecture</span>
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="duration">Modernization</span>
+                <span class="location">Architecture</span>
               </div>
               <h3>.NET Migrations & Architecture</h3>
               <ul>
@@ -187,10 +208,10 @@
               </ul>
             </article>
 
-            <article>
-              <div>
-                <span>Leadership</span>
-                <span>People & Practices</span>
+            <article class="timeline-card">
+              <div class="timeline-meta">
+                <span class="duration">Leadership</span>
+                <span class="location">People & Practices</span>
               </div>
               <h3>Team Leadership</h3>
               <ul>
@@ -204,41 +225,43 @@
       </section>
 
       <!-- Projects Section -->
-      <section id="projects">
-        <div>
-          <p>Projects</p>
-          <h2>Selected demos & practice</h2>
-          <div>
-            <article>
-              <h3>Inventory Management App</h3>
+      <section id="projects" class="section muted">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Projects</p>
+            <h2>Selected demos & practice</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="card project-card">
+              <div class="card-title">Inventory Management App</div>
               <p>
                 A demo inventory system with role-based workflows, built with ASP.NET Core Web API and Angular. Covers stock control, ordering, and audit-friendly logs.
               </p>
-              <div>
+              <div class="tags">
                 <span>.NET Core</span>
                 <span>Angular</span>
                 <span>REST</span>
               </div>
             </article>
 
-            <article>
-              <h3>.NET Todo App</h3>
+            <article class="card project-card">
+              <div class="card-title">.NET Todo App</div>
               <p>
                 Lightweight task manager showcasing clean controllers, repository pattern, and Serilog-based auditing to keep actions transparent.
               </p>
-              <div>
+              <div class="tags">
                 <span>C#</span>
                 <span>ASP.NET MVC</span>
                 <span>Serilog</span>
               </div>
             </article>
 
-            <article>
-              <h3>Web API CRUD Practice</h3>
+            <article class="card project-card">
+              <div class="card-title">Web API CRUD Practice</div>
               <p>
                 Practice API for CRUD operations with ASP.NET Core, RESTful standards, validation, and integration-ready data contracts.
               </p>
-              <div>
+              <div class="tags">
                 <span>ASP.NET Core</span>
                 <span>REST</span>
                 <span>Testing</span>
@@ -249,17 +272,19 @@
       </section>
 
       <!-- Education Section -->
-      <section id="education">
-        <div>
-          <p>Education</p>
-          <h2>Continuous learning</h2>
-          <div>
-            <article>
-              <h3>MSc, Software Engineering</h3>
+      <section id="education" class="section">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Education</p>
+            <h2>Continuous learning</h2>
+          </div>
+          <div class="education-grid">
+            <article class="card">
+              <div class="card-title">MSc, Software Engineering</div>
               <p>University of Europe for Applied Sciences, Potsdam, Germany (In progress)</p>
             </article>
-            <article>
-              <h3>Bachelor, Computer Engineering</h3>
+            <article class="card">
+              <div class="card-title">Bachelor, Computer Engineering</div>
               <p>Foundations in software engineering, systems design, and distributed systems.</p>
             </article>
           </div>
@@ -267,36 +292,38 @@
       </section>
 
       <!-- Career Objective Section -->
-      <section id="objective">
-        <div>
-          <p>Career Objective</p>
-          <h2>Where I'm headed</h2>
-          <p>
+      <section id="objective" class="section muted">
+        <div class="container">
+          <div class="section-header">
+            <p class="eyebrow">Career Objective</p>
+            <h2>Where I'm headed</h2>
+          </div>
+          <p class="body-text">
             Backend-focused full-stack developer seeking enterprise engineering roles that blend .NET backend services with modern front-end integration. I thrive in system modernization, scalable distributed systems, and shipping resilient APIs that power real business outcomes.
           </p>
-          <div>
-            <a href="#home">Back to top</a>
-            <a href="#projects">Explore projects</a>
+          <div class="cta-row">
+            <a class="btn primary" href="#home">Back to top</a>
+            <a class="btn ghost" href="#projects">Explore projects</a>
           </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div>
+    <footer class="footer">
+      <div class="container footer-grid">
         <div>
-          <strong>Bikram Duwal</strong>
+          <div class="brand-footer">Bikram Duwal</div>
           <p>Enterprise backend engineering with clean architecture and reliable delivery.</p>
         </div>
-        <div>
+        <div class="footer-links">
           <a href="#home">Home</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
           <a href="#objective">Objective</a>
         </div>
-        <div>
+        <div class="footer-cta">
           <p>Open to backend-focused, enterprise engineering roles.</p>
-          <a href="#experience">See my impact</a>
+          <a class="btn primary" href="#experience">See my impact</a>
         </div>
       </div>
     </footer>

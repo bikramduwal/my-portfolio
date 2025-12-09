@@ -1,0 +1,17 @@
+/* Base styles and variables */
+:root {
+    --bg: #f5f7fb;
+    --text: #0f172a;
+  }
+
+
+
+body {
+    margin: 0;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
