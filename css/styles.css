@@ -1,28 +1,44 @@
 /* Base styles and variables */
 :root {
-    --bg: #f5f7fb;
-    --surface: #ffffff;
-    --muted: #eef2fb;
-    --text: #0f172a;
-    --text-muted: #4b5563;
-    --accent: #4f46e5;
-    --accent-2: #22c55e;
-    --border: #e5e7eb;
-    --shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
-    --gradient: linear-gradient(135deg, #4f46e5, #22c55e);
-  }
-  
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --muted: #eef2fb;
+  --text: #0f172a;
+  --text-muted: #4b5563;
+  --accent: #4f46e5;
+  --accent-2: #22c55e;
+  --border: #e5e7eb;
+  --shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+  --gradient: linear-gradient(135deg, #4f46e5, #22c55e);
+}
 
-  
-  body {
-    margin: 0;
-    font-family: "Inter", system-ui, -apple-system, sans-serif;
-    background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
-    scroll-behavior: smooth;
-    transition: background 0.3s ease, color 0.3s ease;
-  }
+body.dark-theme {
+  --bg: #0c0f1a;
+  --surface: #0f1628;
+  --muted: #10182d;
+  --text: #e5e7eb;
+  --text-muted: #9aa4b5;
+  --accent: #8b97ff;
+  --accent-2: #4ade80;
+  --border: #1f2937;
+  --shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  transition: background 0.3s ease, color 0.3s ease;
+}
   
   a {
     color: inherit;
@@ -93,6 +109,10 @@
     background: rgba(255, 255, 255, 0.8);
     backdrop-filter: blur(16px);
     border-bottom: 1px solid var(--border);
+  }
+
+  body.dark-theme .navbar {
+    background: rgba(12, 15, 26, 0.9);
   }
   
   .nav-container {
@@ -251,6 +271,11 @@
     color: var(--text);
     border: 1px solid rgba(79, 70, 229, 0.15);
   }
+
+  body.dark-theme .pill {
+    background: rgba(139, 151, 255, 0.12);
+    border-color: rgba(139, 151, 255, 0.2);
+  }
   
   .pill-number {
     font-weight: 800;
@@ -397,6 +422,11 @@
     border: 1px solid rgba(79, 70, 229, 0.2);
     font-weight: 600;
     font-size: 0.9rem;
+  }
+
+  body.dark-theme .tags span {
+    background: rgba(139, 151, 255, 0.12);
+    border-color: rgba(139, 151, 255, 0.2);
   }
   
   
