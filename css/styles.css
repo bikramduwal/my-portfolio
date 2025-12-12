@@ -555,5 +555,58 @@ body {
       gap: 8px;
     }
   }
+
+  /* Print styles */
+  @media print {
+    .navbar,
+    .theme-toggle,
+    .nav-toggle,
+    .hero-actions,
+    .cta-row,
+    .footer-cta {
+      display: none;
+    }
+
+    body {
+      background: white;
+      color: black;
+    }
+
+    .section {
+      padding: 24px 0;
+      page-break-inside: avoid;
+    }
+
+    .card,
+    .timeline-card {
+      page-break-inside: avoid;
+      box-shadow: none;
+      border: 1px solid #ddd;
+    }
+  }
+
+  /* Focus styles for accessibility */
+  a:focus-visible,
+  button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  /* Reduced motion for accessibility */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+
+    .reveal-on-scroll {
+      opacity: 1;
+      transform: none;
+    }
+  }
   
   
