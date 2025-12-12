@@ -61,5 +61,25 @@ document.addEventListener('DOMContentLoaded', () => {
       navToggle?.setAttribute('aria-expanded', 'false');
     }
   });
+
+  // ===== SCROLL REVEAL ANIMATIONS =====
+  // Intersection Observer for scroll animations
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          // Stop observing once animated
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.2 }
+  );
+
+  // Observe all elements with reveal-on-scroll class
+  document.querySelectorAll('.reveal-on-scroll').forEach((element) => {
+    observer.observe(element);
+  });
 });
 
