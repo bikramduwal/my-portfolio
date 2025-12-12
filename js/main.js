@@ -1,10 +1,14 @@
-// Theme Toggle Functionality
+// Theme Toggle & Mobile Navigation
 document.addEventListener('DOMContentLoaded', () => {
   const body = document.body;
   const themeToggle = document.getElementById('theme-toggle');
   const themeIcon = themeToggle?.querySelector('.theme-icon');
   const themeLabel = themeToggle?.querySelector('.theme-label');
+  const navToggle = document.getElementById('nav-toggle');
+  const navLinks = document.getElementById('nav-links');
+  const navAnchors = navLinks?.querySelectorAll('a') || [];
 
+  // ===== THEME TOGGLE =====
   // Check for saved theme preference or default to system preference
   const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
   const savedTheme = localStorage.getItem('theme');
@@ -33,6 +37,29 @@ document.addEventListener('DOMContentLoaded', () => {
   themeToggle?.addEventListener('click', () => {
     const nextTheme = body.classList.contains('dark-theme') ? 'light' : 'dark';
     setTheme(nextTheme);
+  });
+
+  // ===== MOBILE NAVIGATION =====
+  // Toggle mobile menu
+  navToggle?.addEventListener('click', () => {
+    const isOpen = navLinks?.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  // Close mobile menu when clicking a link
+  navAnchors.forEach((link) => {
+    link.addEventListener('click', () => {
+      navLinks?.classList.remove('open');
+      navToggle?.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', (e) => {
+    if (!navToggle?.contains(e.target) && !navLinks?.contains(e.target)) {
+      navLinks?.classList.remove('open');
+      navToggle?.setAttribute('aria-expanded', 'false');
+    }
   });
 });
 
